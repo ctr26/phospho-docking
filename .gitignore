@@ -6,3 +6,4 @@ dist/
 results/
 *.pdbqt
 .ruff_cache/
+.worktrees/
